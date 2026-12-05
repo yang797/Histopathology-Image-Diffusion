@@ -1,7 +1,5 @@
 # Histopathology Image Generation with DDPM
 
-**ECE 285 Homework 3 — Yang Zeng**
-
 A PyTorch implementation of an unconditional denoising diffusion probabilistic model (DDPM) for generating **64 × 64 histopathology images**. The diffusion process and time-conditioned U-Net are implemented directly, without a diffusion-model library or pretrained denoiser.
 
 ## Results
