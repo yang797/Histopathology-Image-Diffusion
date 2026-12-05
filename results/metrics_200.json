@@ -1,0 +1,13 @@
+{
+  "fid": 98.16586694470558,
+  "inception_score": 3.7412655876400263,
+  "n_real": 352,
+  "n_fake": 352,
+  "feature_extractor": "torchvision Inception_V3_Weights.DEFAULT, pool3 2048-D",
+  "preprocessing": "Resize short side / center crop 64; bilinear 299; ImageNet mean/std",
+  "is_protocol": "one global estimate, no splits",
+  "reference": "data/Histopathology",
+  "generated": "outputs/eval_200_generated5179",
+  "seed": 42,
+  "torch_version": "2.7.1+cu128"
+}

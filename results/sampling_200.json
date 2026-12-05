@@ -1,0 +1,11 @@
+{
+  "checkpoint": "outputs/ddpm64/epoch_200.pt",
+  "out": "outputs/eval_200_generated5179",
+  "n": 352,
+  "batch_size": 32,
+  "seed": 2026,
+  "device": "cuda",
+  "epoch": 200,
+  "sampler": "ancestral DDPM",
+  "steps": 1000
+}

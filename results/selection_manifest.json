@@ -1,0 +1,183 @@
+{
+  "n_generated_per_checkpoint": 352,
+  "checkpoints": [
+    200,
+    400
+  ],
+  "method": "Manual independent selection of 16 visually strong, varied examples per checkpoint; disjoint file indices between epochs.",
+  "criteria": [
+    "natural pink/purple appearance",
+    "visible local structure",
+    "variety of texture and tissue coverage"
+  ],
+  "disclosure": "Selected qualitative examples, not a random or representative sample. Quantitative evaluation uses all 352 generated images per checkpoint.",
+  "image_processing": "Unmodified original 64x64 pixels; assembled into grids with 2-pixel white gutters.",
+  "sources": {
+    "200/000016.png": {
+      "original_path": "Homework/Hw3/outputs/eval_200_generated5179/000016.png",
+      "sha256": "ceb1684935cede4ebd8aa2876110c0b9695085daa977b1490d1f2845e096ee57"
+    },
+    "200/000029.png": {
+      "original_path": "Homework/Hw3/outputs/eval_200_generated5179/000029.png",
+      "sha256": "b6bd5a5e496bcc02dbab10588e802348aac472c7ccf645d86ae8437862aebc91"
+    },
+    "200/000043.png": {
+      "original_path": "Homework/Hw3/outputs/eval_200_generated5179/000043.png",
+      "sha256": "d6ae543b1e4bb3271b84cc5c88842f4632883c2c846900bf946d49ac9171cbdb"
+    },
+    "200/000067.png": {
+      "original_path": "Homework/Hw3/outputs/eval_200_generated5179/000067.png",
+      "sha256": "90612f30d7af9531640f8b21c271760ebf006a157477e507a7e8acf53d910319"
+    },
+    "200/000099.png": {
+      "original_path": "Homework/Hw3/outputs/eval_200_generated5179/000099.png",
+      "sha256": "c9f3952cbe21007d216e1600ca818dd64b4da59f0112f548a671f3b77bdecfb3"
+    },
+    "200/000124.png": {
+      "original_path": "Homework/Hw3/outputs/eval_200_generated5179/000124.png",
+      "sha256": "5e016c23f8327385ab7b9adc50d1ffb852b2ee58873fa841fb76c51723e2dcb9"
+    },
+    "200/000146.png": {
+      "original_path": "Homework/Hw3/outputs/eval_200_generated5179/000146.png",
+      "sha256": "f864db221ff8694697c1d27b41bbf3178b93fd073da6ab1a70ad8694356b7f70"
+    },
+    "200/000169.png": {
+      "original_path": "Homework/Hw3/outputs/eval_200_generated5179/000169.png",
+      "sha256": "de60c2043f332ad27444452dfb5210bcd718fc9750aaacc50c29746c3ba5fba9"
+    },
+    "200/000193.png": {
+      "original_path": "Homework/Hw3/outputs/eval_200_generated5179/000193.png",
+      "sha256": "ed87ad110bdfd4d9d41aaebba29a5751f831eaef8f56302bf87981c5e489acb6"
+    },
+    "200/000196.png": {
+      "original_path": "Homework/Hw3/outputs/eval_200_generated5179/000196.png",
+      "sha256": "cb2849dfdb2afefc9a7553ee9c8cc96070685de77573d83a63591d41f2c1b720"
+    },
+    "200/000235.png": {
+      "original_path": "Homework/Hw3/outputs/eval_200_generated5179/000235.png",
+      "sha256": "b061404535fd074cc3f731d792f82975123e5f663bb11408eb6cff3e69d01d56"
+    },
+    "200/000247.png": {
+      "original_path": "Homework/Hw3/outputs/eval_200_generated5179/000247.png",
+      "sha256": "b06d46ffaa1ac7c071d8d4c7c72edd9c5b6f96091abca477eb8acce6ff3ca4a7"
+    },
+    "200/000254.png": {
+      "original_path": "Homework/Hw3/outputs/eval_200_generated5179/000254.png",
+      "sha256": "2c306567febd1bd6a33833f99dd41ebc3fef702e47b1f4a2aead54ac669012b0"
+    },
+    "200/000282.png": {
+      "original_path": "Homework/Hw3/outputs/eval_200_generated5179/000282.png",
+      "sha256": "83b67b97e21e3114f266857b44c819d9dbbf7691c7924fc0a9773eed43807cba"
+    },
+    "200/000304.png": {
+      "original_path": "Homework/Hw3/outputs/eval_200_generated5179/000304.png",
+      "sha256": "6051e359568c6b5ffd1dc4d464a71e561dff2a68d81b2ff158091a86ae6812b4"
+    },
+    "200/000321.png": {
+      "original_path": "Homework/Hw3/outputs/eval_200_generated5179/000321.png",
+      "sha256": "f7e28a31f5d6378c06bff395a13988960ab7f9d57772b36b230c5e17bd4ea6d9"
+    },
+    "400/000004.png": {
+      "original_path": "Homework/Hw3/outputs/eval_400_generated5179/000004.png",
+      "sha256": "eda15c1a7984cdc5d8a36db8d9e9a925a26865252e3a27cfaa2460d96fff807b"
+    },
+    "400/000024.png": {
+      "original_path": "Homework/Hw3/outputs/eval_400_generated5179/000024.png",
+      "sha256": "38243d362de8444497b45df8947ae4b3ff6e04f3f59e7945b48a18183823e8f4"
+    },
+    "400/000038.png": {
+      "original_path": "Homework/Hw3/outputs/eval_400_generated5179/000038.png",
+      "sha256": "2c1b553f9b6e6d142aaa27515f83f548941d07f2e1707867b13d0f52cc2d2efe"
+    },
+    "400/000068.png": {
+      "original_path": "Homework/Hw3/outputs/eval_400_generated5179/000068.png",
+      "sha256": "83cc7a981475ef2f4c120826af16c20d823cfecc08e49f2cc341cd3eba9417c3"
+    },
+    "400/000092.png": {
+      "original_path": "Homework/Hw3/outputs/eval_400_generated5179/000092.png",
+      "sha256": "dcb86019aaf828cc0f6611f3b1e37cded80a3e32b0b4ff7b20cf27b21f4e7361"
+    },
+    "400/000108.png": {
+      "original_path": "Homework/Hw3/outputs/eval_400_generated5179/000108.png",
+      "sha256": "ca6711b5b388b9a8858d11a7a165c1d625b07b1aaa8021aebfc64e1d8369101f"
+    },
+    "400/000116.png": {
+      "original_path": "Homework/Hw3/outputs/eval_400_generated5179/000116.png",
+      "sha256": "2b609058f51ae7792df902dc4dd5a07b945a19b819dbb798f849cf3bd61a7892"
+    },
+    "400/000125.png": {
+      "original_path": "Homework/Hw3/outputs/eval_400_generated5179/000125.png",
+      "sha256": "b2740c86d487237dcb9fa419774ee0771173efeb6dafd140913c04f2f4dc12b9"
+    },
+    "400/000130.png": {
+      "original_path": "Homework/Hw3/outputs/eval_400_generated5179/000130.png",
+      "sha256": "2ed7ccd96afb5df894888fbfeaa8127cf1a28cc2f8b846ca0664a4e9d8a73ec9"
+    },
+    "400/000150.png": {
+      "original_path": "Homework/Hw3/outputs/eval_400_generated5179/000150.png",
+      "sha256": "77fee0b5916a5a4e2e00060e436875e86260b2d06660badeb6f0043530b8d843"
+    },
+    "400/000178.png": {
+      "original_path": "Homework/Hw3/outputs/eval_400_generated5179/000178.png",
+      "sha256": "1ec0f4c8793a71761286569414cb0e07610b38da812d6c5968e2f279edeb8522"
+    },
+    "400/000210.png": {
+      "original_path": "Homework/Hw3/outputs/eval_400_generated5179/000210.png",
+      "sha256": "1b7b35ec7b0db920b35f395df399bbce374579849deacee3ba7f0afee3fc366a"
+    },
+    "400/000262.png": {
+      "original_path": "Homework/Hw3/outputs/eval_400_generated5179/000262.png",
+      "sha256": "98cedad4da46ca9bcbc8ea8e68283f3f761a3847fb773c47ae78fbfa2e514936"
+    },
+    "400/000275.png": {
+      "original_path": "Homework/Hw3/outputs/eval_400_generated5179/000275.png",
+      "sha256": "dd91d87929434e5eed5f9e23aa81368afc978161b54a4b92fd4f88bdc459a3e4"
+    },
+    "400/000302.png": {
+      "original_path": "Homework/Hw3/outputs/eval_400_generated5179/000302.png",
+      "sha256": "5e2695ffe983f3c496f903b9921fca48e391306d46ca3eaabe13c030f9f6078a"
+    },
+    "400/000346.png": {
+      "original_path": "Homework/Hw3/outputs/eval_400_generated5179/000346.png",
+      "sha256": "831d16095181e461b17cc34b6f78766fe65e16b62f7476e72a35b3524e5580a6"
+    }
+  },
+  "selected_ids_by_epoch": {
+    "200": [
+      16,
+      29,
+      43,
+      67,
+      99,
+      124,
+      146,
+      169,
+      193,
+      196,
+      235,
+      247,
+      254,
+      282,
+      304,
+      321
+    ],
+    "400": [
+      4,
+      24,
+      38,
+      68,
+      92,
+      108,
+      116,
+      125,
+      130,
+      150,
+      178,
+      210,
+      262,
+      275,
+      302,
+      346
+    ]
+  }
+}
